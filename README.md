@@ -8,7 +8,7 @@
 
 - **26300.9974 (26H2) Latest - EN-US, RU-RU and ZH-CN**
 - **26300.9974 (26H2) `LTSC` - EN-US**
-- **26200.9974 (25H2) Latest - EN-US, RU-RU and ZH-CN**
+- **26200.10253 (25H2) Latest - EN-US, RU-RU and ZH-CN**
 - **26200.9974 (25H2) `LTSC` - EN-US**
 - **26100.10251 (24H2) Latest - EN-US, RU-RU and ZH-CN**
 - **26100.9974 (24H2) `LTSC` - EN-US**
