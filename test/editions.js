@@ -83,11 +83,11 @@ const editions = {
     "23h2-latest": {
         "Professional": {
             "English (United States)": {
-                "esd": "https://drive.google.com/file/d/19ST-f53oAuy0vwjamo_xbfLPPPFOMr2I/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1pvlwzdf7Dy51pkQiG474QSjS3H0Q_r9O/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-16_112123",
-                "size": 5828024720,
-                "sha256": "b43bdc0c6f993f0550b7b787045be576be01af9371199bb1f59cfe53709c8ce2",
+                "esd": "https://drive.google.com/file/d/1bTGVM6tdB5c8UHFdUeodFi7L70rO7jif/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1QlwrR3-q-3U5eM5yvhFlow57GhR5ZsL4/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-21_174501",
+                "size": 5828035762,
+                "sha256": "aa5cc90a6fbd6001d0bc11bea8a4797fc4228ec08410bc7159d38b3e21dd05f5",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -97,7 +97,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "en-US",
-                        "size": 25970845742
+                        "size": 25970847670
                     },
                     {
                         "index": 2,
@@ -107,7 +107,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "en-US",
-                        "size": 25970845742
+                        "size": 25970847670
                     },
                     {
                         "index": 3,
@@ -117,7 +117,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "en-US",
-                        "size": 25970845742
+                        "size": 25970847670
                     },
                     {
                         "index": 4,
@@ -127,7 +127,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "en-US",
-                        "size": 25682827167
+                        "size": 25682829095
                     },
                     {
                         "index": 5,
@@ -137,7 +137,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "en-US",
-                        "size": 25970845742
+                        "size": 25970847670
                     },
                     {
                         "index": 6,
@@ -147,16 +147,16 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "en-US",
-                        "size": 25970845742
+                        "size": 25970847670
                     }
                 ]
             },
             "Russian (Russia)": {
-                "esd": "https://drive.google.com/file/d/1UT6PWug8sRnviMrUA5wL6GurHqGglvuZ/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1xwZnhNfcoYhEUA0AITEwV4j8jhd6SScy/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-16_101425",
-                "size": 5759246606,
-                "sha256": "04d05401b60b97262ebcf896ab4dc5f5b9da8cc2e2c29dc52b2a8b7a3197959a",
+                "esd": "https://drive.google.com/file/d/1fSDxEjXy-P0Z5JC2jP85q_vLPNxItG9k/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1QtCuXdxxZ0I-edhBZUxha4_dvwxj_hN9/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-21_172931",
+                "size": 5759356972,
+                "sha256": "8fad0b048712504162d94b79165b1d959d2722dd6179a06055112f7640e1403e",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -166,7 +166,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "ru-RU",
-                        "size": 25995369680
+                        "size": 25995372430
                     },
                     {
                         "index": 2,
@@ -176,7 +176,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "ru-RU",
-                        "size": 25995369680
+                        "size": 25995372430
                     },
                     {
                         "index": 3,
@@ -186,7 +186,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "ru-RU",
-                        "size": 25995369680
+                        "size": 25995372430
                     },
                     {
                         "index": 4,
@@ -196,7 +196,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "ru-RU",
-                        "size": 25705039243
+                        "size": 25705041993
                     },
                     {
                         "index": 5,
@@ -206,7 +206,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "ru-RU",
-                        "size": 25995369680
+                        "size": 25995372430
                     },
                     {
                         "index": 6,
@@ -216,16 +216,16 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "ru-RU",
-                        "size": 25995369680
+                        "size": 25995372430
                     }
                 ]
             },
             "Chinese (Simplified, China)": {
-                "esd": "https://drive.google.com/file/d/1GN0zZUvs3rsCzJ-sVSimZAD7oLtw20y9/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1jqRFuLwMsAtDCm522cP_uvzIwti-772p/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-16_093732",
-                "size": 5994867690,
-                "sha256": "f0aa08dd8c34138c8a71cb0281eb7a881296e9e52701cf97a2c348362a69ba64",
+                "esd": "https://drive.google.com/file/d/1fRzoDiUN3OH3-_eJex7r6anx_fyG7NcJ/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1V6RoSqCAnZb1QSsXDjB2sf1fxeBog7DH/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-21_173540",
+                "size": 5995457692,
+                "sha256": "b830a17ee6cb0874b2d1482f37b918e8d37785fa7f915811afb908f0bf17ef1d",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -235,7 +235,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "zh-CN",
-                        "size": 26276740948
+                        "size": 26264231385
                     },
                     {
                         "index": 2,
@@ -245,7 +245,7 @@ const editions = {
                         "arch": "ARM64",
                         "build": "22631.7714",
                         "lang": "zh-CN",
-                        "size": 26586611926
+                        "size": 26585208658
                     }
                 ]
             }
