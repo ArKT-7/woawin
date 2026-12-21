@@ -24,7 +24,7 @@ const editionsmeta = {
         "selected": false
     },
     "24h2-latest": {
-        "buildNumber": "26100.9974",
+        "buildNumber": "26100.10251",
         "label": "(24H2) Latest",
         "warn": true,
         "selected": false
@@ -254,11 +254,11 @@ const editions = {
     "24h2-latest": {
         "Professional": {
             "English (United States)": {
-                "esd": "https://drive.google.com/file/d/1CGWmWm3zkzVUM69RHBeLN_5JERRef0Cu/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/14r55RL36mwMWhtYT8zmxnALEbvN2mB9_/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-17_094215",
-                "size": 5545599340,
-                "sha256": "219bb6dd83e034898a930ec9fbc1da3abe27afac3f0a6c0c455e8862b5bd86cf",
+                "esd": "https://drive.google.com/file/d/1kUTSoAf3XFaQ_YUn61esmKFFsMzwiuPe/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1xyLsRxjKayucyHTT1bzr6fKRXtw3b6YJ/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-21_195610",
+                "size": 5687681902,
+                "sha256": "3fe3a8f77eb7bb7e1a2c45f42a1107b9223c011c702861473ee48fb2609b9b80",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -266,9 +266,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 28210819917
+                        "size": 28646748708
                     },
                     {
                         "index": 2,
@@ -276,9 +276,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 28210819917
+                        "size": 28646748708
                     },
                     {
                         "index": 3,
@@ -286,9 +286,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 28210819917
+                        "size": 28646748708
                     },
                     {
                         "index": 4,
@@ -296,9 +296,9 @@ const editions = {
                         "edition_id": "Core",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 27647232850
+                        "size": 28086707857
                     },
                     {
                         "index": 5,
@@ -306,9 +306,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 28210819917
+                        "size": 28646748708
                     },
                     {
                         "index": 6,
@@ -316,18 +316,18 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 28210819917
+                        "size": 28646748708
                     }
                 ]
             },
             "Russian (Russia)": {
-                "esd": "https://drive.google.com/file/d/1HA6dW6K5S4b_-kWw0mOTiA49yKNy3GlY/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1pAP2JcJJTcmk7QtUaHy1CJpYXcKKfBb5/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-17_070608",
-                "size": 5469321640,
-                "sha256": "4dd28a33cc6ac8783f8f64fa439818169f1b6affb4772ad8e5339cdc25147fa1",
+                "esd": "https://drive.google.com/file/d/11hRcnvoiQF1X5QjvywJjqYT3RtzuIRda/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1YpKWNFt0WhmRSa_zLeha9I-1fdi3hIUU/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-21_195621",
+                "size": 5608049554,
+                "sha256": "3222d819f0b068b7163b203ed9d109ba8653acba756b9ae2ebeb88a99e44366a",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -335,9 +335,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "ru-RU",
-                        "size": 28275773032
+                        "size": 28714728651
                     },
                     {
                         "index": 2,
@@ -345,9 +345,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "ru-RU",
-                        "size": 28275773032
+                        "size": 28714728651
                     },
                     {
                         "index": 3,
@@ -355,9 +355,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "ru-RU",
-                        "size": 28275773032
+                        "size": 28714728651
                     },
                     {
                         "index": 4,
@@ -365,9 +365,9 @@ const editions = {
                         "edition_id": "Core",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "ru-RU",
-                        "size": 27691700644
+                        "size": 28145639138
                     },
                     {
                         "index": 5,
@@ -375,9 +375,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "ru-RU",
-                        "size": 28275773032
+                        "size": 28714728651
                     },
                     {
                         "index": 6,
@@ -385,18 +385,18 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "ru-RU",
-                        "size": 28275773032
+                        "size": 28714728651
                     }
                 ]
             },
             "Chinese (Simplified, China)": {
-                "esd": "https://drive.google.com/file/d/1f4RVvesDUs5aInASX82I5eCd1z53C8qc/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1_HpIOCAAFe9SEDhg8j7qV5Szl8icsuge/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-17_061403",
-                "size": 5674518294,
-                "sha256": "aac983e36671995e35571f787acccd1050efbbacc08be8ec9872cce9a9138b8c",
+                "esd": "https://drive.google.com/file/d/16SYjPenUqsgDJUquhRyp1Nhr51AMlTNB/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1wUaTQAC40K81KvxLX_jIbaN0X811XFpZ/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-21_192232",
+                "size": 5831238896,
+                "sha256": "acec1cb4349746d1b7fbc7411a0a06892aad6af26883f1c411e65dd95bd56e2a",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -404,9 +404,9 @@ const editions = {
                         "edition_id": "CoreCountrySpecific",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "zh-CN",
-                        "size": 28432180261
+                        "size": 28871346427
                     },
                     {
                         "index": 2,
@@ -414,9 +414,9 @@ const editions = {
                         "edition_id": "Professional",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "zh-CN",
-                        "size": 28987289494
+                        "size": 29431678904
                     }
                 ]
             }
