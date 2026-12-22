@@ -6,7 +6,7 @@ const editionsmeta = {
         "selected": true
     },
     "26h2-ltsc": {
-        "buildNumber": "26300.9974",
+        "buildNumber": "26300.10253",
         "label": "(26H2) LTSC",
         "warn": true,
         "selected": false
@@ -18,7 +18,7 @@ const editionsmeta = {
         "selected": false
     },
     "25h2-ltsc": {
-        "buildNumber": "26200.9974",
+        "buildNumber": "26200.10253",
         "label": "(25H2) LTSC",
         "warn": true,
         "selected": false
@@ -30,7 +30,7 @@ const editionsmeta = {
         "selected": false
     },
     "24h2-ltsc": {
-        "buildNumber": "26100.9974",
+        "buildNumber": "26100.10251",
         "label": "(24H2) LTSC",
         "warn": true,
         "selected": false
@@ -425,11 +425,11 @@ const editions = {
     "24h2-ltsc": {
         "Professional": {
             "English (United States)": {
-                "esd": "https://drive.google.com/file/d/1mQbXCWRmCw-u0Cz7Kf6_N20o5LnZ7H3M/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1GOtdEGiWdpdDVxlwoE_t73ZLOMMv067n/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-18_205811",
-                "size": 5308797254,
-                "sha256": "e6bcfe6c2a56c8f66f0eb2aff59fb936d1c2fd2928bcff5f8755cfc45b50898d",
+                "esd": "https://drive.google.com/file/d/1AEouBtUlT3NuVtbWN2ZL1JFzEmOcHHQE/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1jtuH-P-REu3uykYYEXwKPczQO0k04mG5/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-21_235017",
+                "size": 5362435560,
+                "sha256": "a0683257b5071c70df33274eadc3a6c58d3933bc74e25cb4cb004dfb082f9f26",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -437,9 +437,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 27236262857
+                        "size": 27568434502
                     },
                     {
                         "index": 2,
@@ -447,9 +447,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 27236262857
+                        "size": 27568434502
                     },
                     {
                         "index": 3,
@@ -457,9 +457,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 27236262857
+                        "size": 27568434502
                     },
                     {
                         "index": 4,
@@ -467,9 +467,9 @@ const editions = {
                         "edition_id": "EnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 27233830700
+                        "size": 27565150369
                     },
                     {
                         "index": 5,
@@ -477,9 +477,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 27236262857
+                        "size": 27568434502
                     },
                     {
                         "index": 6,
@@ -487,9 +487,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26100.9974",
+                        "build": "26100.10251",
                         "lang": "en-US",
-                        "size": 27236262857
+                        "size": 27568434502
                     }
                 ]
             }
@@ -669,11 +669,11 @@ const editions = {
     "25h2-ltsc": {
         "Professional": {
             "English (United States)": {
-                "esd": "https://drive.google.com/file/d/1svVpxeU7x3hsmmBk1b8H_K1X-5YJfSlb/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1z8l_yFbl6GHhTT3hjzYNCKtBMhXr1yWa/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-18_201659",
-                "size": 5312549266,
-                "sha256": "4e973c8a6bcba1d4b1f9cdf849b33817af5d2e4989d582d52d9d2a66d79a2d3a",
+                "esd": "https://drive.google.com/file/d/1VzsvAJ1xky63oHStGm_kOrTEf7Uj3Pdw/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/1QigK_Z0vxnkdvyi9Pgl-EbK2kogtn-Ar/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-22_000348",
+                "size": 5364182600,
+                "sha256": "bd38c244095af0fe891e6a4fa0f2646dcd493ff5503897c4e456e41516ee0448",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -681,9 +681,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26200.9974",
+                        "build": "26200.10253",
                         "lang": "en-US",
-                        "size": 27236208108
+                        "size": 27424951070
                     },
                     {
                         "index": 2,
@@ -691,9 +691,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26200.9974",
+                        "build": "26200.10253",
                         "lang": "en-US",
-                        "size": 27236208108
+                        "size": 27424951070
                     },
                     {
                         "index": 3,
@@ -701,9 +701,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26200.9974",
+                        "build": "26200.10253",
                         "lang": "en-US",
-                        "size": 27236208108
+                        "size": 27424951070
                     },
                     {
                         "index": 4,
@@ -711,9 +711,9 @@ const editions = {
                         "edition_id": "EnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26200.9974",
+                        "build": "26200.10253",
                         "lang": "en-US",
-                        "size": 27233380690
+                        "size": 27420905089
                     },
                     {
                         "index": 5,
@@ -721,9 +721,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26200.9974",
+                        "build": "26200.10253",
                         "lang": "en-US",
-                        "size": 27236208108
+                        "size": 27424951070
                     },
                     {
                         "index": 6,
@@ -731,9 +731,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26200.9974",
+                        "build": "26200.10253",
                         "lang": "en-US",
-                        "size": 27236208108
+                        "size": 27424951070
                     }
                 ]
             }
@@ -913,11 +913,11 @@ const editions = {
     "26h2-ltsc": {
         "Professional": {
             "English (United States)": {
-                "esd": "https://drive.google.com/file/d/19dk0uxGHMX02OZonGqEpA4V88t22a9QX/view?usp=drivesdk",
-                "iso": "https://drive.google.com/file/d/1kC1naMtnxCeEk5IynsdxfZQNKV4gr3rp/view?usp=drivesdk",
-                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-11-18_204203",
-                "size": 5316292584,
-                "sha256": "5f9501b23fb1ee9afe061f0b54e745a7bc0548d2b6e410d37b4ca99a2615b680",
+                "esd": "https://drive.google.com/file/d/1wut4uz5H3l0pca_ipn30_s613iUfkkiz/view?usp=drivesdk",
+                "iso": "https://drive.google.com/file/d/14c7kZRBmCgQt6HjNNTYRDr448h6jRN-B/view?usp=drivesdk",
+                "git": "https://github.com/ArKT-7/woawin/releases/tag/2026-12-22_002214",
+                "size": 5380594176,
+                "sha256": "3348622eaef94db31f915f4e686018aad5152f54faee0412c81807b797331123",
                 "all_indexes": [
                     {
                         "index": 1,
@@ -925,9 +925,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26300.9974",
+                        "build": "26300.10253",
                         "lang": "en-US",
-                        "size": 27273746643
+                        "size": 27619613336
                     },
                     {
                         "index": 2,
@@ -935,9 +935,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26300.9974",
+                        "build": "26300.10253",
                         "lang": "en-US",
-                        "size": 27273746643
+                        "size": 27619613336
                     },
                     {
                         "index": 3,
@@ -945,9 +945,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26300.9974",
+                        "build": "26300.10253",
                         "lang": "en-US",
-                        "size": 27273746643
+                        "size": 27619613336
                     },
                     {
                         "index": 4,
@@ -955,9 +955,9 @@ const editions = {
                         "edition_id": "EnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26300.9974",
+                        "build": "26300.10253",
                         "lang": "en-US",
-                        "size": 27269687348
+                        "size": 27612045812
                     },
                     {
                         "index": 5,
@@ -965,9 +965,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26300.9974",
+                        "build": "26300.10253",
                         "lang": "en-US",
-                        "size": 27273746643
+                        "size": 27619613336
                     },
                     {
                         "index": 6,
@@ -975,9 +975,9 @@ const editions = {
                         "edition_id": "IoTEnterpriseS",
                         "type": "Operating System",
                         "arch": "ARM64",
-                        "build": "26300.9974",
+                        "build": "26300.10253",
                         "lang": "en-US",
-                        "size": 27273746643
+                        "size": 27619613336
                     }
                 ]
             }
